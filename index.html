@@ -46,8 +46,8 @@
     href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600&family=Nothing+You+Could+Do&display=swap"
     rel="stylesheet"
   >
-  <link rel="stylesheet" href="styles.css?v=20261026-logo" />
-  <link rel="canonical" href="https://themoonandmossapothecary.com/" />
+<link rel="stylesheet" href="styles.css?v=20261104-events" />
+<link rel="canonical" href="https://themoonandmossapothecary.com/" />
 </head>
 <body>
   <div class="announcement">
@@ -171,21 +171,17 @@
       </div>
     </section>
 
-    <section class="lower-grid">
-      <div class="shipping-panel reveal">
-        <div class="shipping-copy">
-          <p class="eyebrow">MISS THE MARKET?</p>
-          <h2>Can’t Make It In Person?<br><span>You can still shop online!</span></h2>
-          <p>Place your order for shipping and get your favorite products delivered right to your door.</p>
-          <a class="pill pill--pink" href="shop.html">▢ Shop for Shipping</a>
-        </div>
-        <div class="box-art" aria-hidden="true">
-          <span class="branch">❧</span>
-          <div class="box">☾</div>
-          <em>Good products.<br>Happier days. ♡</em>
-        </div>
+    <section class="upcoming-events" id="upcoming-events" aria-labelledby="events-title">
+      <div class="events-heading">
+        <p class="eyebrow">GATHER WITH US</p>
+        <h2 id="events-title"><span aria-hidden="true">❧</span> Upcoming Events <span aria-hidden="true">❧</span></h2>
+        <p>A little community. A little seasonal magic.</p>
       </div>
+      <div class="events-grid" id="events-grid"></div>
+      <noscript><p class="events-noscript">Enable JavaScript to see our upcoming community events and markets.</p></noscript>
+    </section>
 
+    <section class="lower-grid lower-grid--maker">
       <div class="about-panel reveal" id="about">
         <div class="about-copy">
           <p class="eyebrow">MEET THE MAKER</p>
@@ -222,6 +218,7 @@
     <p class="footer-credit">Designed by 2e Studio</p>
   </footer>
 
+  <script src="events.js?v=20261104"></script>
   <script src="script.js"></script>
 </body>
 </html>
