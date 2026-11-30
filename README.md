@@ -31,7 +31,7 @@ Then open:
 1. Replace `ORDER_EMAIL` at the top of `shop.js` with the client's real order email.
 2. Add prices if/when the client confirms them. The current catalog intentionally does **not** invent prices.
 3. Confirm exact product availability and any final product names/descriptions with the client.
-4. Update homepage events in the clearly labeled `upcomingEvents` list at the top of `events.js` (date, name, location, description). Dates use `YYYY-MM-DD`; list order controls display order. No CMS or event links are configured.
+4. Configure the private Live Events Manager Sheet, Apps Script, and server environment described in `docs/live-events-setup.md`. Homepage events no longer come from a hard-coded JavaScript list.
 5. Add real social URLs in the footer/top bar.
 
 ## Hosting
